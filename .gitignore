@@ -1,0 +1,11 @@
+*.o
+*.a
+*.elf
+*.hex
+*.bin
+*.map
+*.eep
+*.d
+build/
+.cache/
+.DS_Store
