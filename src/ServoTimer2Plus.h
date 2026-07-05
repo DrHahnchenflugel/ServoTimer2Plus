@@ -72,7 +72,6 @@
     Timer2, PWM on pins 3 and 11 may be affected while the library is active.
 */
 
-
 // ensure this library description is only included once
 #ifndef ServoTimer2Plus_h
 #define ServoTimer2Plus_h
