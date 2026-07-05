@@ -1,15 +1,15 @@
 // this sketch cycles three servos at different rates 
 
-#include <ServoTimer2.h>  // the servo library
+#include <ServoTimer2Plus.h>  // the servo library
 
 // define the pins for the servos
 #define rollPin  2
 #define pitchPin 3
 #define yawPin   4
 
-ServoTimer2 servoRoll;    // declare variables for up to eight servos
-ServoTimer2 servoPitch; 
-ServoTimer2 servoYaw; 
+ServoTimer2Plus servoRoll;    // declare variables for up to eight servos
+ServoTimer2Plus servoPitch; 
+ServoTimer2Plus servoYaw; 
  
 void setup() {
   servoRoll.attach(rollPin);     // attach a pin to the servos and they will start pulsing
